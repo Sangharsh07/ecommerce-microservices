@@ -15,10 +15,10 @@
     <modules>
         <module>common</module>
         <module>api-gateway</module>
-        <module>product-service</module>
-        <module>order-service</module>
-        <module>user-service</module>
-        <module>inventory-service</module>
+<!--        <module>product-service</module>-->
+<!--        <module>order-service</module>-->
+<!--        <module>user-service</module>-->
+<!--        <module>inventory-service</module>-->
     </modules>
 
     <!-- Centralized version management - all services inherit these -->
