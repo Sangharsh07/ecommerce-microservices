@@ -1,0 +1,13 @@
+# Ignore all configuration files across all microservice folders
+**/application.yml
+**/application.properties
+
+# Ignore Eclipse-specific files
+**/.project
+**/.classpath
+**/.settings/
+
+# Ignore build directories
+**/target/
+**/bin/
+s
