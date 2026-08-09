@@ -1,0 +1,7 @@
+D:\workspace\ecommerce-microservices\product-service\src\main\java\controller\ProductController.java
+D:\workspace\ecommerce-microservices\product-service\src\main\java\dto\ProductRequest.java
+D:\workspace\ecommerce-microservices\product-service\src\main\java\dto\ProductResponse.java
+D:\workspace\ecommerce-microservices\product-service\src\main\java\entity\Product.java
+D:\workspace\ecommerce-microservices\product-service\src\main\java\mapper\ProductMapper.java
+D:\workspace\ecommerce-microservices\product-service\src\main\java\repository\ProductRepository.java
+D:\workspace\ecommerce-microservices\product-service\src\main\java\service\ProductService.java

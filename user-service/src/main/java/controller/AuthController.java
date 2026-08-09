@@ -1,0 +1,37 @@
+package controller;
+
+import org.springframework.http.HttpStatus;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.ResponseStatus;
+import org.springframework.web.bind.annotation.RestController;
+
+import dto.ApiResponse;
+import dto.LoginRequest;
+import dto.LoginResponse;
+import dto.RegisterRequest;
+import dto.UserResponse;
+import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
+import service.UserService;
+
+@RestController
+@RequestMapping("/auth")
+@RequiredArgsConstructor
+public class AuthController {
+
+	private final UserService userService;
+
+	@PostMapping("/register")
+	@ResponseStatus(HttpStatus.CREATED)
+	public ApiResponse<UserResponse> register(@Valid @RequestBody RegisterRequest request) {
+		return ApiResponse.success(userService.register(request));
+	}
+
+	@PostMapping("/login")
+	public ApiResponse<LoginResponse> login(@Valid @RequestBody LoginRequest request) {
+		return ApiResponse.success(userService.login(request));
+	}
+
+}
