@@ -17,6 +17,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 public class OrderCreatedEvent {
+	public static final String OrderItemEvent = null;
 	private Long orderId;
 	private Long userId;
 	private List<OrderItemsEvent> items;
