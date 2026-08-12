@@ -6,12 +6,17 @@ import java.util.Date;
 import javax.crypto.SecretKey;
 
 import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.JwtException;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.security.Keys;
-
+/**
+ * Handles JWT creation and validation.
+ * Uses HMAC-SHA256: same secret must be configured in all services.
+ */
+@Component
 public class JwtUtil {
 
 	@Value("${jwt.secret}")
